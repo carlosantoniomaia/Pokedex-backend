@@ -4,6 +4,8 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 
 @Entity
@@ -18,12 +20,17 @@ public class Ability {
     private boolean isHidden;
     private int slot;
 
+    @ManyToOne
+    @JoinColumn(name = "pokemon_id")
+    private Pokemons pokemons;
+
     public Ability(){}
 
     public Ability(Long id, String name, boolean isHidden, int slot){
         this.id = id;
         this.isHidden = isHidden;
         this.slot = slot;
+        this.name = name;
     }
 
     public Long getId() {
@@ -56,6 +63,14 @@ public class Ability {
 
     public void setSlot(int slot) {
         this.slot = slot;
+    }
+
+    public Pokemons getPokemons() {
+        return pokemons;
+    }
+
+    public void setPokemons(Pokemons pokemons) {
+        this.pokemons = pokemons;
     }
 
     

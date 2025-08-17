@@ -31,7 +31,7 @@ public class Pokemons {
     }
 
     @OneToMany(mappedBy = "Pokemons", cascade = CascadeType.ALL, orphanRemoval = true)
-    private List<Ability> ability = new ArrayList<>();
+    private List<Ability> abilities = new ArrayList<>();
 
     public Long getId() {
         return id;
@@ -57,12 +57,12 @@ public class Pokemons {
         this.imageUrl = imageUrl;
     }
 
-    public List<Ability> getAbility() {
-        return ability;
+    public List<Ability> getAbilities() {
+        return abilities;
     }
 
-    public void setAbility(List<Ability> ability) {
-        this.ability = ability;
+    public void setAbilities(List<Ability> abilities) {
+        this.abilities = abilities;
     }
 
     

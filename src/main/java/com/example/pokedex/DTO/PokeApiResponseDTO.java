@@ -31,10 +31,10 @@ public class PokeApiResponseDTO {
     public void setSprites(Sprites sprites) {
         this.sprites = sprites;
     }
-    public List<AbilityWrapper> getAbility() {
+    public List<AbilityWrapper> getAbilities() {
         return abilities;
     }
-    public void setAbility(List<AbilityWrapper> abilities) {
+    public void setAbilities(List<AbilityWrapper> abilities) {
         this.abilities = abilities;
     }
 
